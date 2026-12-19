@@ -1,6 +1,6 @@
 github.com/armon/go-socks5 v0.0.0-20160902184237-e75332964ef5 h1:0CwZNZbxp69SHPdPJAN/hZIm0C4OItdklCFmMRWYpio=
 github.com/armon/go-socks5 v0.0.0-20160902184237-e75332964ef5/go.mod h1:wHh0iHkYZB8zMSxRWpUBQtwG5a7fFgvEO+odwuTv2gs=
-github.com/lucasew/go-getlistener v0.0.0-20261126183710-e05b86f6c8fc h1:mhWFyoMp20dMwLW9UHMO56KiPPcTxouLF+xTESbHJjk=
-github.com/lucasew/go-getlistener v0.0.0-20261126183710-e05b86f6c8fc/go.mod h1:fiNB6DNrGKzsaEHQtOgO/G+8mwgKqy8N8ptQd+SKElU=
+github.com/lucasew/go-getlistener v0.0.0-20261218103557-6ff30a01cf51 h1:65AyoNsTUIaQ7OEXPEcj8EiThe7amjmkOcmwzZFUFbM=
+github.com/lucasew/go-getlistener v0.0.0-20261218103557-6ff30a01cf51/go.mod h1:fiNB6DNrGKzsaEHQtOgO/G+8mwgKqy8N8ptQd+SKElU=
 golang.org/x/net v0.55.0 h1:bcvxaJn3e1U6InsFWt1JUq1aSjnRxLzT2rtD2KfkDF8=
 golang.org/x/net v0.55.0/go.mod h1:L5U2KuzuOe1lY7Z+aWVIKK6qEeJXnXV9yzGA+WCHJww=

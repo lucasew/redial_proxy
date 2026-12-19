@@ -4,7 +4,7 @@ go 1.25.1
 
 require (
 	github.com/armon/go-socks5 v0.0.0-20160902184237-e75332964ef5
-	github.com/lucasew/go-getlistener v0.0.0-20261126183710-e05b86f6c8fc
+	github.com/lucasew/go-getlistener v0.0.0-20261218103557-6ff30a01cf51
 )
 
 require golang.org/x/net v0.55.0 // indirect
