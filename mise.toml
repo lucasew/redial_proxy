@@ -1,6 +1,6 @@
 [tools]
 go = "1.27.5"
-golangci-lint = "2.13.2"
+golangci-lint = "2.16.0"
 
 [tasks.ci]
 depends = ["lint", "test", "build"]
